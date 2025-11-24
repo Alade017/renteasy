@@ -1,0 +1,8 @@
+{
+	"files.autoSave": "onFocusChange",
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.autoIndentOnPaste": true,
+	"[css]": {
+		"editor.defaultFormatter": "vscode.css-language-features"
+	}
+}
